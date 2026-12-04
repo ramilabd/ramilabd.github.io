@@ -6,4 +6,4 @@ document.querySelector("#lang").onclick=()=>{lang=lang==="ru"?"en":"ru";localSto
 document.querySelector("#theme").onclick=()=>{theme=theme==="light"?"dark":"light";localStorage.setItem("portfolio-theme",theme);appearance()};
 document.querySelector("#year").textContent=new Date().getFullYear();language();appearance();
 let projects=[];function renderProjects(){document.querySelector("#project-grid").innerHTML=projects.map(p=>'<article class="project"><div class="project-top"><span class="eyebrow">'+p.type+'</span><a href="'+p.url+'" target="_blank" rel="noreferrer">GitHub ↗</a></div><h3>'+p.name+'</h3><p>'+p.description[lang]+'</p><div class="tags">'+p.stack.map(s=>'<span>'+s+'</span>').join("")+'</div></article>').join("")}
-fetch("data/projects.json").then(r=>r.json()).then(data=>{projects=data;renderProjects()}).catch(()=>{document.querySelector("#project-grid").textContent="Не удалось загрузить список проектов."});
+fetch("data/projects.json?v=20261204-2", { cache: "no-store" }).then(r=>r.json()).then(data=>{projects=data;renderProjects()}).catch(()=>{document.querySelector("#project-grid").textContent="Не удалось загрузить список проектов."});
