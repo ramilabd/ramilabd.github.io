@@ -1,7 +1,52 @@
 [
-{"name":"Page Analyzer","type":"WEB APPLICATION","url":"https://github.com/ramilabd/python-project-83","description":{"ru":"Веб-приложение для SEO-анализа страниц: отправляет HTTP-запрос по указанному URL и извлекает код ответа, H1, title и meta description.","en":"A web application for SEO analysis that sends an HTTP request to a URL and extracts the response status, H1, title and meta description."},"stack":["Python","Flask","PostgreSQL","BeautifulSoup","Tailwind CSS"]},
-{"name":"Task Manager","type":"WEB APPLICATION","url":"https://github.com/ramilabd/python-project-52","description":{"ru":"Менеджер задач с регистрацией пользователей, управлением задачами и статусами.","en":"A task manager with user registration, task management and status workflows."},"stack":["Python","Django","PostgreSQL","HTML","CSS"]},
-{"name":"Gendiff","type":"CLI TOOL","url":"https://github.com/ramilabd/python-project-lvl2","description":{"ru":"Консольная утилита для сравнения JSON- и YAML-файлов, в том числе с вложенными структурами, с несколькими форматами вывода.","en":"A command-line utility for comparing JSON and YAML files, including nested structures, with multiple output formats."},"stack":["Python","pytest","Ruff","uv"]},
-{"name":"Brain Games","type":"CLI TOOL","url":"https://github.com/ramilabd/python-project-lvl1","description":{"ru":"Набор из пяти математических игр для командной строки.","en":"A collection of five math-based command-line games."},"stack":["Python","Poetry","pytest","GitHub Actions"]},
-{"name":"Airflights","type":"REST API","url":"https://github.com/ramilabd/airflights","description":{"ru":"REST API для работы с маршрутами авиаперелётов и извлечения данных из XML.","en":"A REST API for working with flight routes and extracting data from XML."},"stack":["Python","Flask","Flask-RESTful","lxml"]}
+  {
+    "name": "Page Analyzer",
+    "type": "WEB APPLICATION",
+    "url": "https://github.com/ramilabd/python-project-83",
+    "description": {
+      "ru": "Веб-приложение для SEO-анализа страниц: отправляет HTTP-запрос по указанному URL и извлекает код ответа, H1, title и meta description.",
+      "en": "A web application for SEO analysis that sends an HTTP request to a URL and extracts the response status, H1, title and meta description."
+    },
+    "stack": ["Python", "Flask", "PostgreSQL", "BeautifulSoup", "Tailwind CSS"]
+  },
+  {
+    "name": "Task Manager",
+    "type": "WEB APPLICATION",
+    "url": "https://github.com/ramilabd/python-project-52",
+    "description": {
+      "ru": "Менеджер задач с регистрацией пользователей, управлением задачами и статусами.",
+      "en": "A task manager with user registration, task management and status workflows."
+    },
+    "stack": ["Python", "Django", "PostgreSQL", "HTML", "CSS"]
+  },
+  {
+    "name": "Gendiff",
+    "type": "CLI TOOL",
+    "url": "https://github.com/ramilabd/python-project-lvl2",
+    "description": {
+      "ru": "Консольная утилита для сравнения JSON- и YAML-файлов, в том числе с вложенными структурами, с несколькими форматами вывода.",
+      "en": "A command-line utility for comparing JSON and YAML files, including nested structures, with multiple output formats."
+    },
+    "stack": ["Python", "pytest", "Ruff", "uv"]
+  },
+  {
+    "name": "Brain Games",
+    "type": "CLI TOOL",
+    "url": "https://github.com/ramilabd/python-project-lvl1",
+    "description": {
+      "ru": "Набор из пяти математических игр для командной строки.",
+      "en": "A collection of five math-based command-line games."
+    },
+    "stack": ["Python", "Poetry", "pytest", "GitHub Actions"]
+  },
+  {
+    "name": "Airflights",
+    "type": "REST API",
+    "url": "https://github.com/ramilabd/airflights",
+    "description": {
+      "ru": "REST API для работы с маршрутами авиаперелётов и извлечения данных из XML.",
+      "en": "A REST API for working with flight routes and extracting data from XML."
+    },
+    "stack": ["Python", "Flask", "Flask-RESTful", "lxml"]
+  }
 ]
